@@ -1,0 +1,9 @@
+/* Dashboard styles */
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+.stat {
+  padding: 18px; border-radius: 20px; background: var(--bg2);
+  box-shadow: 10px 10px 20px #d9d9de, -10px -10px 20px #ffffff;
+}
+.stat-title { font-size: 13px; color: var(--muted); }
+.stat-value { font-size: 24px; font-weight: 700; margin-top: 8px; }
+.section { margin-top: 20px; }
